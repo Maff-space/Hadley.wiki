@@ -6,3 +6,16 @@ This is a collaborative project to create an instruction manual for assembling a
 
 
 Bottom line, I don't remotely know how to use GitHub.  However, a year ago I didn't know how to build a telescope -- so let's see how this goes.
+
+
+
+
+
+
+In no particular order, salient things come to mind:
+-CAD assembly diagrams, maybe even animations
+-notes on gluedown (and explaining why silicone)
+-warnings on solar observing
+-caution about installing hardware (EX, tilt scope when collimating, assemble secondary cell OUTSIDE of scope so you don't drop bolts/etc *into* the primary)
+-refined bill of materials with precise counts
+-better explanation of the effects of spider choice
