@@ -13,7 +13,8 @@ Bottom line, I don't remotely know how to use GitHub.  However, a year ago I did
 
 
 In no particular order, salient things come to mind:
-* -CAD assembly diagrams, maybe even animations
+* - HOW TO PRINT: this is important.
+* -CAD assembly diagrams, maybe even animations.  A lot of people struggle with the 
 * -notes on gluedown (and explaining why silicone)
 * -warnings on solar observing
 * -caution about installing hardware (EX, tilt scope when collimating, assemble secondary cell OUTSIDE of scope so you don't drop bolts/etc *into* the primary)
